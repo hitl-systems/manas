@@ -1,4 +1,7 @@
-The manas model weights are released under the Apache License 2.0, as is the model they
-continue from (StrandsAgents/strands-decider-12B-gemma4-v2-2611, built on
-google/gemma-4-12B-it). The full licence text ships with the weights on Hugging Face and is at
-https://www.apache.org/licenses/LICENSE-2.0.
+The manas model weights are released under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+They continue from StrandsAgents/strands-decider-12B-gemma4-v2-2611 (built on
+google/gemma-4-12B-it), which is Apache-2.0; its licence and notice ship with the weights on
+Hugging Face.

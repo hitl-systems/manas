@@ -53,4 +53,6 @@ curl -s localhost:8000/v1/systemone -H 'content-type: application/json' -d '{
 
 ## Licence
 
-Apache-2.0, as the start model.
+The manas weights are released under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/):
+attribution, non-commercial use only, share-alike. The model they continue from is Apache-2.0;
+its licence and notice ship with the weights.
