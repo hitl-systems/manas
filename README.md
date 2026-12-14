@@ -49,6 +49,7 @@ curl -s localhost:8000/v1/systemone -H 'content-type: application/json' -d '{
 | Benchmark | **manas-12B-2612** (12B) | Kev (27B) | Cloudflare Clef | Jev |
 |---|---|---|---|---|
 | Decision Index 0.3 (public) | **64.99** | 56.69 | 61.71 | 57.96 |
+| Decision Index 0.3 vision (public) | **62.93** | – | – | – |
 | Typed Decisions, accuracy | **0.745** | 0.744 | 0.728 | 0.727 |
 | safeagents judge bench, balanced accuracy | 0.868 | **0.937** | 0.808 | – |
 
