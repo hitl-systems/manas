@@ -6,6 +6,8 @@ manas is an open-weight decision model from HITL Systems. Give it the state of a
 and a few typed questions (hint or answer, block or allow, which team) and it answers all of
 them in one pass, with a probability for every option.
 
+**Model:** [hitl-systems/manas-12B-2612 on Hugging Face](https://huggingface.co/hitl-systems/manas-12B-2612)
+
 ```bash
 pip install strands-decider
 strands-decider serve hitl-systems/manas-12B-2612 --port 8000 --model-name manas-12B-2612
