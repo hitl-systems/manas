@@ -55,6 +55,11 @@ curl -s localhost:8000/v1/systemone -H 'content-type: application/json' -d '{
 
 manas leads on the Decision Index at less than half Kev's size. Kev leads on safeagents.
 
+Submitted to the
+[Decision Index](https://github.com/apolinario/decision-index/pull/640) (text and vision),
+[Typed Decisions](https://huggingface.co/datasets/LocalLLaMA/typed-decisions/discussions/100) and
+[safeagents judge bench](https://huggingface.co/datasets/harness-hub/safeagents-judge-bench/discussions/5).
+
 ## Licence
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): free for research and
