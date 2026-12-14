@@ -46,11 +46,13 @@ curl -s localhost:8000/v1/systemone -H 'content-type: application/json' -d '{
 
 ## Results
 
-| Benchmark | manas-12B-2612 | Cloudflare Clef |
-|---|---|---|
-| Decision Index 0.3 (public) | **64.99** | 61.71 |
-| Typed Decisions, accuracy | **0.745** | 0.728 |
-| safeagents judge bench, balanced accuracy | **0.868** | 0.808 |
+| Benchmark | **manas-12B-2612** (12B) | Kev (27B) | Cloudflare Clef | Jev |
+|---|---|---|---|---|
+| Decision Index 0.3 (public) | **64.99** | 56.69 | 61.71 | 57.96 |
+| Typed Decisions, accuracy | **0.745** | 0.744 | 0.728 | 0.727 |
+| safeagents judge bench, balanced accuracy | 0.868 | **0.937** | 0.808 | – |
+
+manas leads on the Decision Index at less than half Kev's size. Kev leads on safeagents.
 
 ## Licence
 
